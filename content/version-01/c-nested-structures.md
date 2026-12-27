@@ -60,3 +60,5 @@ int main() {
 
   return 0;
 }
+ ### Reference 
+ W3Schools. (n.d.). C nested structures. https://www.w3schools.com/c/c_structs_nested.php 
