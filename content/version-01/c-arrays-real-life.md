@@ -1,11 +1,12 @@
-| title | C Arrays - Real-Life Examples |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 4 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi contoh penggunaan nyata array di bahasa pemrograman C berdasarkan W3Schools. |
+---
+date: 2026-12-28
+title: "C Arrays Real-Life Examples"
+group: "Paket 27"
+sorts: 4
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi contoh penggunaan nyata array di bahasa pemrograman C berdasarkan W3Schools."
+---
 
 ## General
 
