@@ -1,11 +1,12 @@
-| title | C The Null Character |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 8 |
-| terms | programing |
-| owner | Raden Zaky Anwar |
-| description | Dokumentasi bahasa pemrograman C mengenai karakter null (\0) dan cara lain membuat string berdasarkan W3Schools. |
+---
+date: 2026-12-28
+title: "C The Null Character"
+group: "Paket 27"
+sorts: 8
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai karakter null (\0) dan cara lain membuat string berdasarkan W3Schools."
+---
 
 ## General
 
