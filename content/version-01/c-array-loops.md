@@ -1,15 +1,16 @@
-| title | C Array Loop |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 3 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi bahasa pemrograman C mengenai perulangan pada array menggunakan loop for dan rumus sizeof. |
+---
+date: 2026-12-28
+title: "C Array Loops"
+group: "Paket 27"
+sorts: 3
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai perulangan pada array menggunakan loop for dan rumus sizeof."
+---
 
 ## General
 
-### Loop Through an Array
+### Melakukan Perulangan pada Array
 Anda dapat menggunakan perulangan `for` untuk menelusuri elemen-elemen array dengan menuliskan ukuran array di dalam kondisi perulangan (pada contoh ini array memiliki 4 elemen, jadi kita menggunakan `i < 4`). Namun, hal ini tidak ideal karena hanya akan bekerja untuk array dengan ukuran tertentu:
 
 **Contoh**
@@ -23,7 +24,7 @@ for (i = 0; i < 4; i++) {
 }
 ```
 
-### Making Better Loops
+### Membuat Perulangan yang Lebih Baik
 Pada bab sebelumnya, Anda telah belajar cara menghitung jumlah elemen dalam sebuah array menggunakan rumus `sizeof`. Sekarang kita dapat menggunakannya untuk menulis perulangan yang bekerja untuk array dengan ukuran apa pun. Ini lebih fleksibel dan berkelanjutan:
 
 **Contoh**
