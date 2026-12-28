@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28
 title: "C Pointers Code Challenge"
-group: "Paket 27"
+group: "3D"
 sorts: 21
 terms: "programing"
 owner: Raden Zaky Anwar-1251170157
