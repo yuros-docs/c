@@ -1,11 +1,12 @@
-| title | C Character Functions |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 12 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi bahasa pemrograman C mengenai fungsi karakter pada header ctype.h berdasarkan W3Schools. |
+---
+date: 2026-12-28
+title: "C Character Functions"
+group: "3D"
+sorts: 12
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai fungsi karakter pada header ctype.h berdasarkan W3Schools."
+---
 
 ## General
 
