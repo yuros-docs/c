@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28
 title: "C Pointers"
-group: "Paket 27"
+group: "3D"
 sorts: 17
 terms: "programing"
 owner: Raden Zaky Anwar-1251170157
