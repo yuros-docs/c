@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28
 title: "C Pass By Reference"
-group: "Paket 27"
+group: "3D"
 sorts: 24
 terms: "programing"
 owner: Raden Zaky Anwar-1251170157
