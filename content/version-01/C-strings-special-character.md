@@ -1,11 +1,12 @@
-| title | C Special Characters |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 10 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi bahasa pemrograman C mengenai karakter khusus (escape characters) pada string. |
+---
+date: 2026-12-28
+title: "C String Special Characters"
+group: "Paket 27"
+sorts: 10
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai karakter khusus (escape characters) pada string."
+---
 
 ## General
 
