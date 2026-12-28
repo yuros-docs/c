@@ -1,11 +1,12 @@
-| title | C Strings and Loops |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 9 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi bahasa pemrograman C mengenai perulangan melalui karakter-karakter string menggunakan for dan strlen(). |
+---
+date: 2026-12-28
+title: "C String Loops"
+group: "Paket 27"
+sorts: 9
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai perulangan melalui karakter-karakter string menggunakan for dan strlen()."
+---
 
 ## General
 
