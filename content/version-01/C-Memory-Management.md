@@ -1,9 +1,9 @@
 ---
 date: 28-12-2026
-tittle: C Memory Management
+title: C Memory Management
 sorts: 8
 terms: "programming"
-owner: Raden Roro Azka Raihanah (1251770160)
+owner: Raden Roro Azka Raihanah (1251170160)
 description: Penjelasan tentang manajemen memori dalam bahasa C
 --- 
 
