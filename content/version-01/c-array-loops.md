@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28
 title: "C Array Loops"
-group: "Paket 27"
+group: "3D"
 sorts: 3
 terms: "programing"
 owner: Raden Zaky Anwar-1251170157
