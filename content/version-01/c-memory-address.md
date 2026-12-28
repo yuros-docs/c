@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28
 title: "C Memory Address "
-group: "Paket 27"
+group: "3D"
 sorts: 16
 terms: "programing"
 owner: Raden Zaky Anwar-1251170157
