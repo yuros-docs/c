@@ -1,11 +1,12 @@
-| title | C String Functions |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 11 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi bahasa pemrograman C mengenai fungsi-fungsi string bawaan dari header `<string.h>` (`strlen`, `strcat`, `strcpy`, dan `strcmp`). |
+---
+date: 2026-12-28
+title: "C String Functions"
+group: "Paket 27"
+sorts: 11
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai fungsi-fungsi string bawaan dari header `<string.h>` (`strlen`, `strcat`, `strcpy`, dan `strcmp`)."
+---
 
 ## General
 
