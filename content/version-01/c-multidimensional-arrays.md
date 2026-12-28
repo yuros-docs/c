@@ -1,11 +1,12 @@
-| title | C Multidimensional Arrays | 
-| ----- | ----- | 
-| date | 2026-12-28 |
-| group | Paket 27 | 
-| sorts | 5 | 
-| terms | programing | 
-| owner | Raden Zaky Anwar-1251170157 | 
-| description | Dokumentasi bahasa pemrograman C mengenai array multidimensi (2D dan 3D) berdasarkan materi W3Schools. | 
+---
+date: 2026-12-28
+title: "C Multidimensional Arrays"
+group: "Paket 27"
+sorts: 5
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai array multidimensi (2D dan 3D) berdasarkan materi W3Schools."
+---
 
 ## General
 
