@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28
 title: "C Arrays"
-group: "Paket 27"
+group: "3D"
 sorts: 1
 terms: "programing"
 owner: Raden Zaky Anwar-1251170157
@@ -199,5 +199,4 @@ Penggunaan array di bahasa C perlu memperhatikan batas indeks (*index out of bou
 
 ## Reference
 
-- W3Schools. (n.d.). *C Arrays*.
-https://www.w3schools.com/c/c_arrays.php
+- W3Schools. (n.d.). *C Arrays*. https://www.w3schools.com/c/c_arrays.php
