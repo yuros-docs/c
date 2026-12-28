@@ -1,11 +1,12 @@
-| title | C Arrays |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 1 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi bahasa pemrograman C mengenai Array berdasarkan materi W3Schools. |
+---
+date: 2026-12-28
+title: "C Arrays"
+group: "Paket 27"
+sorts: 1
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai Array berdasarkan materi W3Schools."
+---
 
 ## General
 
