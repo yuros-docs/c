@@ -1,11 +1,12 @@
-| title | C Arrays Code Challenge |
-| :--- | :--- |
-| date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 6 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Tantangan kode (Code Challenge) materi C Arrays berdasarkan W3Schools. |
+---
+date: 2026-12-28
+title: "C Arrays Code Challenge"
+group: "Paket 27"
+sorts: 6
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Tantangan kode (Code Challenge) materi C Arrays berdasarkan W3Schools."
+---
 
 ## General
 
