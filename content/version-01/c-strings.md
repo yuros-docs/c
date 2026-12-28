@@ -1,11 +1,12 @@
-| title | C Strings | 
-| ----- | ----- | 
-| date | 2026-12-28 |
-| group | Paket 27 | 
-| sorts | 7 | 
-| terms | programing | 
-| owner | Raden Zaky Anwar-1251170157 | 
-| description | Dokumentasi bahasa pemrograman C mengenai String berdasarkan materi W3Schools. | 
+---
+date: 2026-12-28
+title: "C Strings"
+group: "Paket 27"
+sorts: 7
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai String berdasarkan materi W3Schools."
+---
 
 ## General
 
