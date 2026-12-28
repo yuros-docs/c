@@ -1,15 +1,16 @@
-| title | C Array Size |
-| :--- | :--- |
-|date | 2026-12-28 |
-| group | Paket 27 |
-| sorts | 2 |
-| terms | programing |
-| owner | Raden Zaky Anwar-1251170157 |
-| description | Dokumentasi bahasa pemrograman C mengenai cara mengetahui ukuran dan jumlah elemen array menggunakan operator sizeof. |
+---
+date: 2026-12-28
+title: "C Arrays Size"
+group: "Paket 27"
+sorts: 2
+terms: "programing"
+owner: Raden Zaky Anwar-1251170157
+description: "Dokumentasi bahasa pemrograman C mengenai cara mengetahui ukuran dan jumlah elemen array menggunakan operator sizeof."
+---
 
 ## General
 
-### Get Array Size
+### Mendapatkan Ukuran Array
 Untuk mendapatkan ukuran sebuah array, Anda dapat menggunakan operator `sizeof`:
 
 **Contoh**
@@ -38,7 +39,7 @@ Mengetahui ukuran memori sebuah array sangat berguna saat Anda bekerja dengan pr
 
 Namun bagaimana jika Anda hanya ingin mengetahui berapa banyak elemen yang disimpan oleh array tersebut?
 
-### Get the Number of Elements
+### Mendapatkan Jumlah Elemen
 Jika Anda ingin mengetahui berapa banyak elemen yang dimiliki sebuah array, Anda dapat menggunakan rumus berikut, yang membagi total ukuran array dengan ukuran satu elemen:
 
 **Contoh**
