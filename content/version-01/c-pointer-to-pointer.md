@@ -10,7 +10,7 @@ description: "Dokumentasi bahasa pemrograman C mengenai *pointer to pointer* (*d
 
 ## General
 
-### Pointer to Pointer
+### Pointer ke Pointer
 Kamu juga dapat memiliki sebuah ***pointer* yang menunjuk ke *pointer* lain**. Ini disebut ***pointer to pointer*** (atau "*double pointer*").
 
 Ini mungkin terdengar membingungkan pada awalnya, tetapi sebenarnya hanya satu langkah tambahan: sebuah *pointer* yang menyimpan *alamat dari pointer lain*.
@@ -49,7 +49,7 @@ Jadi:
 - `*ptr` = nilai dari `myNum`
 - `**pptr` = nilai dari `myNum` melalui kedua level
 
-### Visualize a Pointer to Pointer
+### Visualisasi Pointer ke Pointer
 Pilih ekspresi untuk melihat bagian memori yang dibacanya (`pptr`, `*pptr`, `**pptr`):
 
 ```c
@@ -67,7 +67,7 @@ printf("%p\n", pptr);
 
 `pptr` memberikan nilai yang tersimpan di dalam `pptr`: alamat memori dari `ptr`.
 
-### Changing Values Through a Pointer to Pointer
+### Mengubah Nilai Melalui Pointer ke Pointer
 Karena `**pptr` mengakses variabel aslinya, kamu juga dapat menggunakannya untuk mengubah nilai variabel tersebut:
 
 ```c
@@ -80,13 +80,13 @@ int **pptr = &ptr;
 printf("myNum = %d\n", myNum); // prints 20
 ```
 
-### Summary
+### Ringkasan
 - ***Pointer to pointer*** menyimpan alamat dari *pointer* lain.
 - `*ptr` memberikan nilai dari sebuah variabel.
 - `**pptr` memberikan nilai yang sama dengan mengikuti kedua *pointer*.
 - Ini dapat berguna saat **meneruskan *pointer* ke fungsi** atau bekerja dengan struktur data yang kompleks.
 
-### Exercise
+### Latihan
 Apa yang disimpan oleh sebuah *pointer to pointer*?
 
 - *The value of a variable*
