@@ -10,7 +10,7 @@ description: "okumentasi bahasa pemrograman C mengenai alamat memori (*memory ad
 
 ## General
 
-### Alamat Memori
+### Alamat MemorI
 Saat sebuah variabel dibuat di C, nilainya disimpan di suatu tempat di dalam memori komputer.
 
 **Alamat memori (*memory address*)** adalah lokasi tempat variabel tersebut disimpan.
