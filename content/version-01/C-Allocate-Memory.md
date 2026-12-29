@@ -1,6 +1,7 @@
 ---
-date : 28-12-2026
+date : 2026-12-29T21:35:00+07:00
 title: "C Allocate Memory"
+group: C
 sorts: 9
 terms: "programing"
 owner: Raden Roro Azka Raihanah (1251170160)
@@ -77,7 +78,11 @@ Seperti yang disebutkan sebelumnya, kita tidak dapat menggunakan sizeof untuk me
 int *students;
 int numStudents = 12;
 students = calloc(numStudents, sizeof(*students));
-printf("%zu", numStudents * sizeof(*students)); // 48 byte
+```
+
+### code snipet 5
+```
+printf("%zu", numStudents *sizeof(*students)); // 48 byte
 ```
 
 Berikut perbedaan antara kedua contoh siswa tersebut:
