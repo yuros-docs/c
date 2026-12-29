@@ -1,4 +1,5 @@
 ---
+date : 2026-12-28 09:00:00 +0700
 title: C <limits.h>
 group: C Reference
 sorts: 2
@@ -167,6 +168,4 @@ Header `<limits.h>` sudah menjadi bagian wajib pustaka standar C sejak standar a
 
 ## Reference
 
-* cppreference.com. (n.d.). *Limits of integer types*. https://cppreference.com
-* International Organization for Standardization. (2018). *Information technology — Programming languages — C* (ISO/IEC 9899:2018).
 * W3Schools. (n.d.). *C limits (limits.h) library*. https://w3schools.com
