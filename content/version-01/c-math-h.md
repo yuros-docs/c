@@ -1,4 +1,5 @@
 ---
+date : 2026-12-28 09:00:00 +0700
 title: C <math.h>
 group: C Reference
 sorts: 3
@@ -156,6 +157,4 @@ Header `<math.h>` sudah ada sejak standar awal ANSI C (C89/C90), lalu mendapat b
 
 ## Reference
 
-* cppreference.com. (n.d.). *Mathematics*. https://cppreference.com
-* International Organization for Standardization. (2018). *Information technology — Programming languages — C* (ISO/IEC 9899:2018).
 * W3Schools. (n.d.). *C math (math.h) library*. https://w3schools.com
