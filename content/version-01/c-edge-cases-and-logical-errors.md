@@ -2,7 +2,7 @@
 date: 2026-12-29T08:58:00+07:00
 title: "Penanganan Kesalahan dalam Pemecahan Masalah Bahasa C (C Problem Solving Errors)"
 group: "c"
-sorts: 62
+sorts: 61
 terms: "programing"
 owner: Fachri Azmi Muharam
 description: "Dokumentasi mengenai jenis-jenis kesalahan umum dalam pemrograman bahasa C (kesalahan sintaks, runtime, dan logika) serta cara mengenali dan memperbaikinya."
