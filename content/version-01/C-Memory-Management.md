@@ -1,6 +1,7 @@
 ---
-date: 28-12-2026
-tittle: "C Memory Management"
+date: 2026-12-29T21:40:00+07:00
+title: "C Memory Management"
+group: C
 sorts: 8
 terms: "programming"
 owner: Raden Roro Azka Raihanah (1251770160)
@@ -49,6 +50,22 @@ Manajemen memori adalah proses menangani seberapa banyak memori yang digunakan p
 Berikut adalah langkah-langkah ketika kamu bekerja dengan memori dinamis:
 
 ### code snipet 2
+```
+int *ptr = malloc(sizeof(*ptr));
+```
+###  code snipet 3
+```
+ptr[0] = 12;
+```
+###  code snipet 4
+```
+ptr = realloc(ptr, 2 * sizeof(*ptr));
+```
+###  code snipet 5
+```
+free(ptr);
+```
+
 1. Alokasi (Allocate)
    malloc() / calloc()
         ↓
