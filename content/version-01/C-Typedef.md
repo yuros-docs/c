@@ -1,7 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C typedef"
+group: C
 sorts: 5
+terms: "programing"
 owner: Raden Roro Azka Raihanah (1251170160)
 description: "Penjelasan tentang typedef dalam bahasa C"
 ---
@@ -12,8 +14,8 @@ Kata kunci typedef memungkinkan kamu membuat nama baru (alias) untuk tipe yang s
 Contohnya, alih-alih selalu menulis float, kita dapat membuat tipe baru bernama Temperature untuk membuat kode lebih jelas:
 
 ## Attribute
-| Elemen | Fungsi |
-|--------|--------|
+|   Elemen  | Fungsi |
+|-----------|--------|
 | `typedef` | Membuat nama baru untuk suatu tipe |
 | `struct`  | Bisa digabung agar tidak perlu menulis `struct` berulang |
 | `enum`    | Bisa digabung agar tidak perlu menulis `enum` berulang |
