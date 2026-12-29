@@ -1,4 +1,5 @@
 ---
+date : 2026-12-28 09:00:00 +0700
 title: C <stddef.h>
 group: C Reference
 sorts: 5
@@ -6,6 +7,7 @@ terms: programming
 owner: Al Zahra Refiani
 description: Catatan referensi tentang header <stddef.h> yang menyediakan tipe data dan makro standar untuk ukuran memori serta pointer di bahasa C.
 ---
+
 ## General
 
 Di bahasa C, urusan mengecek ukuran memori, menghitung jumlah elemen array, sampai mengukur jarak antar alamat *pointer* adalah hal yang sering kita temui. Masalahnya, ukuran tipe data bawaan seperti `int` atau `long` kadang berbeda tergantung sistem operasi dan prosesor yang dipakai (misalnya antara perangkat 32-bit dan 64-bit).
@@ -159,6 +161,4 @@ Header `<stddef.h>` sudah ada sejak standar awal ANSI C (C89/C90) dengan isi `si
 
 ## Reference
 
-* cppreference.com. (n.d.). *Common definitions*. https://cppreference.com
-* International Organization for Standardization. (2018). *Information technology — Programming languages — C* (ISO/IEC 9899:2018).
 * W3Schools. (n.d.). *C stddef (stddef.h) library*. https://w3schools.com
