@@ -1,0 +1,189 @@
+---
+date: 2026-12-28
+title: C Function Code Challange
+group: C
+sorts: 1
+terms: programing
+owner: Salsabiila Khulaida
+description: terjemahan Tantanagn fungsi kode C
+---
+
+## General
+Tantangan: Buatlah sebuah fungsi untuk menambahkan dua angka  
+tes pemahamanmu terhadap fungsi C dengan melengkapi tantangan kode kecil
+
+Instruksi
+Kerjakan langkah-langkah berikut secara berurutan.
+1. sebelum `main()`, deklarasikan fungsi bernama `add` yang mengembalikan `int` dan menerima dua parameter `int` bernama `X` dan `Y`
+2. Di dalam fungsi `main()` buat variabel `int` bernama result dan isi dengan `int(5, 3)`.
+3. Di dalam `main()`, tampilkan `result` dengan format specifier yang sesuai
+4. akhiri `main()` dengan `return 0;`
+5. Di bawah `main()`, definisikan fungsi `add` menggunakan nama parameter yang sama, yaitu `X` dan `Y`
+6. Di dalam fungsi `add`, kembalikan hasil penjumlahan `X + Y`
+7. Program harus menghasilkan nilai akhir `8` 
+
+## Attribute
+| Atribut | Keterangan |
+|---|---|
+|sumber materi| W3Schools |
+|Bahasa Pemrograman| C |
+|Jenis| tantangan kode fungsi C|
+|fungsi| `<stdio.h>`, `main()`, `add`, `int`, `result`, `return`, `%d` |
+## Example
+
+###  code snipet 1  
+**Menghitung luas kebun**   
+Fungsi dengan dua parameter dan nilai kembalian `(return)`.
+
+```C
+#include <stdio.h>
+
+int luas(int panjang, int lebar);
+
+int main() {
+    int hasil = luas(8, 5);
+    printf("Luas kebun: %d\n", hasil);
+    return 0;
+}
+
+int luas(int panjang, int lebar) {
+    return panjang * lebar;
+}
+```
+
+**Output**
+
+```text
+Luas kebun: 40
+```
+###  code snipet 2
+**Konversi suhu**   
+Fungsi bertipe `float` dan format `%f`.
+
+```C
+#include <stdio.h>
+
+float keFahrenheit(float celsius);
+
+int main() {
+    float f = keFahrenheit(100);
+    printf("Suhu: %f\n", f);
+    return 0;
+}
+
+float keFahrenheit(float celsius) {
+    return celsius * 9 / 5 + 32;
+}
+```
+
+**Output**
+
+```text
+Suhu: 212.000000
+```
+###  code snipet 3
+**Menentukan nilai ganjil atau genap**   
+Fungsi dengan `if`, operator `%`, dan fungsi `void`.
+
+```C
+#include <stdio.h>
+
+void cekBilangan(int angka);
+
+int main() {
+    cekBilangan(7);
+    cekBilangan(12);
+    return 0;
+}
+
+void cekBilangan(int angka) {
+    if (angka % 2 == 0) {
+        printf("%d genap\n", angka);
+    } else {
+        printf("%d ganjil\n", angka);
+    }
+}
+```
+
+**Output**
+
+```text
+7 ganjil
+12 genap
+```
+###  code snipet 4
+**program menyapa pengguna**   
+Fungsi tanpa parameter dan tanpa nilai kembali.
+
+```C
+#include <stdio.h>
+
+void tampilkanSalam() {
+    printf("Halo, selamat datang!\n");
+    printf("Ayo belajar bahasa C!\n");
+}
+
+int main() {
+    tampilkanSalam();
+
+    return 0;
+}
+```
+
+**Output**
+
+```text
+Halo, selamat datang!
+Ayo belajar bahasa C!
+```
+###  code snipet 5
+**Harga tertinggi di pasar**   
+tiga parameter, `if` bersarang, dan fungsi yang dipanggil lebih dari sekali.
+
+```C
+#include <stdio.h>
+
+int terbesar(int a, int b, int c);
+
+int main() {
+    int hargaMax = terbesar(7000, 19000, 12000);
+    printf("Harga tertinggi: %d\n", hargaMax);
+    return 0;
+}
+
+int terbesar(int a, int b, int c) {
+    int maks = a;
+    if (b > maks) {
+        maks = b;
+    }
+    if (c > maks) {
+        maks = c;
+    }
+    return maks;
+}
+```
+
+**Output**
+
+```text
+Harga tertinggi: 19000
+```
+## Security and Privacy
+**Integer Overflow** Pada bilangan bulat bertanda dapat undefined behavior, artinya standar C tidak menjamin hasilnya. Program bisa menghasilkan angka salah atau hal tak terduga. selain itu, rekursi tanpa kondisi berhenti dapat menyebabkan program crash dampaknya adalah fungsi memanggil dirinya sendiri tanpa henti.
+
+## Spesifications
+
+- Header: `<stdio.h>` dibutuhkan untuk output menggunakan fungsi `printf`
+- `main()`: Prototipe fungsi diatas `main()` karena compiler membaca kode dari atas ke bawah. tanpa `main()`, compiler tidak tahu `add` sebelum baris pemanggilan.
+
+## Compability
+
+| Kategori | Keterangan |
+|---|---|
+| Compiler | `GCC` berfungsi untuk menerjemahkan kode bahasa C menjadi program yang dapat dijalankan komputer dengan perintah seperti `gcc program.c -o program`. |
+| Code editor | Digunakan untuk menulis dan mengedit kode program C. VS Code membutuhkan compiler tambahan agar kode dapat dijalankan. |
+| Sistem operasi | Program dapat dikembangkan dan dijalankan pada Windows, Linux, maupun macOS selama tersedia compiler C yang sesuai. |
+| Portabilitas | kode yang sama berjalan di semua sistem di atas tanpa perubahan. Perbedaannya hanya pada cara kompilasi dan penulisan path file (Windows memakai `\\`) . |
+## Reference
+
+- W3Schools. (n.d.). *C Functions Code Challenge*. Retrieved December 28, 2026, from https://www.w3schools.com/c/c_challenges_functions.php
