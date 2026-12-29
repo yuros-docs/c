@@ -1,6 +1,7 @@
 ---
-date: 29-12-2026
+date: 2026-12-29T21:30:00+07:00
 title: "C Access Memory"
+group: C
 sorts: 10
 terms: "programing"
 owner: Raden Roro Azka Raihanah (1251170160)
@@ -64,6 +65,7 @@ char *ptr2 = (char*) ptr1;
 ptr1[0] = 1684234849;
 printf("%d is %c %c %c %c", *ptr1, ptr2[0], ptr2[1], ptr2[2], ptr2[3]);
 ```
+## Security and Privacy
 
 ## Technical Summary
 Tipe pointer menentukan cara data di memori dibaca.
@@ -77,7 +79,6 @@ Akses memori dengan pointer merupakan bagian dari standar bahasa C (ISO/IEC 9899
 | C89/C90 | Didukung |
 | C99 dan setelahnya | Didukung |
 | C++ | Didukung, hasil `malloc()` dan `calloc()` perlu casting |
--
 
 ## Reference
 W3Schools. (n.d.). *C access memory*. https://www.w3schools.com/c/c_memory_access.php
