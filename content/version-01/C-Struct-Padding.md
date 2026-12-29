@@ -1,6 +1,7 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C Struct Padding"
+group: C
 sorts: 6
 terms: "programing"
 owner: Raden Roro Azka Raihanah (1251170160)
@@ -11,6 +12,14 @@ description: "Penjelasan tentang struct padding dalam bahasa C"
 Ketika kamu membuat struct dalam C, compiler mungkin menambahkan beberapa byte ekstra berupa padding (ganjalan) di antara anggota. Ini dilakukan agar program berjalan lebih cepat di komputermu, karena sebagian besar CPU membaca data lebih efisien ketika data tersebut diselaraskan (aligned) dengan benar di memori.
 Kamu jarang perlu mengkhawatirkan hal ini kecuali kamu bekerja dengan memori tingkat rendah atau format file.Singkatnya: Padding berarti compiler terkadang menambahkan ruang kosong di dalam struct untuk menjaga segala sesuatunya tetap cepat dan selaras dengan benar di memori.
 Mari kita lihat sebuah struct sederhana:
+
+## Attribute
+|     Elemen     |       Fungsi      |
+|----------------|-------------------|
+| `offsetof`     | Posisi member dalam struct |
+| `_Alignof`     | Kebutuhan alignment (C11) |
+| `_Alignas`     | Mengatur alignment (C11) |
+| `#pragma pack` | Mengurangi padding (ekstensi compiler) |
 
 ## Example
 
@@ -93,6 +102,19 @@ Hasil yang umum:
 Struct size: 12
 Union size: 4
 
+### code snipet 4
+```
+printf("%zu\n", _Alignof(struct A)); // umumnya 4
+```
+
+### code snipet 5
+```
+#pragma pack(push, 1)
+struct C { char a; int b; char c; };
+#pragma pack(pop)
+printf("%zu\n", sizeof(struct C)); // umumnya 6
+```
+
 Penjelasan:
 ** Struct: anggota disimpan satu demi satu, sehingga padding ditambahkan di antara mereka.
 ** Union: semua anggota berbagi memori yang sama, sehingga hanya anggota terbesar yang menentukan ukuran totalnya.
@@ -117,6 +139,15 @@ Byte padding bisa berisi sisa data lama di memori. Jika seluruh struct ditulis k
 
 ## Technical Summary
 Padding menukar sedikit memori dengan akses data yang lebih cepat.
+
+## Spesifications
+
+## Compability
+|Teknologi|      Keterangan     |
+|---------|---------------------|
+|   C99   |      Didukung       |
+|   C11   |      Didukung       |
+|   C23   |      Didukung       |
 
 ## Reference
 W3Schools. (n.d.). *C struct padding*. https://www.w3schools.com/c/c_structs_padding.php
