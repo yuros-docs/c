@@ -1,6 +1,7 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "Menambahkan terjemahan C Enums"
+group: C
 sorts: 7
 terms: "programing"
 owner: Raden Roro Azka Raihanah (1251170160) 
@@ -141,10 +142,11 @@ Konstanta enum bertipe integer dan nilainya ditentukan saat kompilasi.
 Enum merupakan bagian dari standar bahasa C (ISO/IEC 9899)
 
 ## Compability
-Teknologi 	Dukungan enum
-C89/C90 	Didukung
-C99 dan setelahnya 	Didukung
-C++ 	Didukung, aturan tipe lebih ketat dan tersedia enum class sejak C++11
+|  Teknologi |	Keterangan  |
+|------------|--------------|
+|   C89/C90  |	Didukung
+|C99 dan setelahnya |	Didukung
+|     C++ 	 |  Didukung, aturan tipe lebih ketat dan tersedia enum class sejak C++11
 
 ## Reference
 W3Schools. (n.d.). C enums. https://www.w3schools.com/c/c_enums.php
