@@ -1,7 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C Unions"
+group: C
 sorts: 4
+terms: "programing"
 owner: Raden Roro Azka Raihanah (1251170160)
 description: "Penjelasan tentang union dalam bahasa C"
 ---
@@ -26,6 +28,7 @@ Namun, union berguna ketika kamu hanya perlu menyimpan salah satu dari beberapa 
 
 Mendeklarasikan Union
 Untuk membuat union, gunakan kata kunci union, dan kemudian buat variabel darinya (sama seperti pada struct):
+
 ## Attribute
 | Elemen | Fungsi |
 |--------|--------|
@@ -125,6 +128,28 @@ Karena anggota terbesar berukuran 36 byte, seluruh union juga akan berukuran 36 
 
 Jika itu adalah struct, ukurannya akan menjadi 40 byte:
 myNum (4 byte) + myString (36 byte) = total 40 byte
+
+### code snipet 4
+ ```
+#include <stdio.h>
+
+enum Jenis { ANGKA, HURUF };
+
+struct Data {
+    enum Jenis jenis;
+    union { int angka; char huruf; } nilai;
+};
+```
+### code snipet 5
+``` 
+int main(void) {
+    struct Data d = { HURUF, { .huruf = 'A' } };
+
+    if (d.jenis == HURUF)
+        printf("%c\n", d.nilai.huruf); // A
+    return 0;
+}
+```
 
 Kapan Menggunakan Union? Gunakan union ketika:
 ** Kamu perlu menyimpan tipe yang berbeda di lokasi yang sama
