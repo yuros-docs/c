@@ -1,7 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C Structs & Pointers"
+groups: C
 sorts: 3
+terms: "programing"
 owner: Raden Roro Azka Raihanah (1251170160)
 description: "Penjelasan tentang struct dan pointer dalam bahasa C"
 ---
@@ -86,7 +88,10 @@ Sama seperti di bab Pass By Reference, kamu dapat mengoper pointer ke struct ke 
 void updateYear(struct Car *c) {
   c->year = 2025;  // Ubah tahun
 }
+```
 
+### code snipet 3
+```
 int main() {
   struct Car myCar = {"Toyota", 2020};
 
@@ -98,6 +103,41 @@ int main() {
   return 0;
 }
 ```
+### code snipet 4
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+struct Mahasiswa { int umur; };
+
+int main(void) {
+    struct Mahasiswa *m = malloc(sizeof *m);
+    if (m == NULL) return 1;
+
+    m->umur = 20;
+    printf("%d\n", m->umur); // 20
+    free(m);
+    return 0;
+}
+```
+### code snipet 5
+```
+#include <stdio.h>
+
+struct Titik { int x, y; };
+
+void geser(struct Titik *t, int dx) {
+    t->x += dx;
+}
+
+int main(void) {
+    struct Titik t = {1, 2};
+    geser(&t, 5);
+    printf("%d %d\n", t.x, t.y); // 6 2
+    return 0;
+}
+```
+
 Mengapa Menggunakan Pointer Struct? Menggunakan pointer dengan struct sangat membantu ketika:
 Kamu ingin menghindari penyalinan data dalam jumlah besar. Alih-alih menyalin seluruh struct, kamu cukup mengoper pointer. Ini membuat programmu lebih cepat dan menggunakan lebih sedikit memori.
 
