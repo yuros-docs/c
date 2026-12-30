@@ -1,5 +1,5 @@
 ---
-date : 2026-12-28 09:00:00 +0700
+date : 2026-12-28 20:30:00 +0700
 title: C <stdbool.h>
 group: C Reference
 sorts: 4
