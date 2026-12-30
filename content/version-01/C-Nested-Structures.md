@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "C Nested Structures"
 terms: "programing"
 short: 1
-owner: Raden roro azka raihanah (1251170160) 
+owner: Raden roro azka raihanah 
 description: "Penjelasan tentang nested structure dalam bahasa C"
 ---
 ## General 
