@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "C Arrays of Structs"
 terms: "programing"
 sorts: 2
-owner: Raden Roro Azka Raihanah (1251170160)
+owner: Raden Roro Azka Raihanah 
 description: "Penjelasan tentang array of structs dalam bahasa C"
 ---
 
