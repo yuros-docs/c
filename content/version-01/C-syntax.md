@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T12:37:12+07:00 |
-| **title** | C Syntax pada W3Schools |
-| **group** | C Programming |
-| **sorts** | 7 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Bedah sintaks program C pertama di W3Schools baris per baris, dari header stdio.h, fungsi main, printf, titik koma, sampai return 0 dan kurung kurawal penutup. |
+---
+date: 2026-12-29T12:37:12+07:00
+title: "C Syntax pada W3Schools"
+group: "C Programming"
+sorts: 7
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Bedah sintaks program C pertama di W3Schools baris per baris, dari header stdio.h, fungsi main, printf, titik koma, sampai return 0 dan kurung kurawal penutup."
+---
 
 ## General
 C Syntax ngebahas program Hello World yang sudah muncul di bab-bab awal, lalu dibedah baris per baris biar paham tiap bagian ngapain. Programnya pendek: `#include <stdio.h>`, baris kosong, `int main() {`, `printf("Hello World!");`, `return 0;`, dan kurung kurawal tutup.
@@ -124,3 +124,4 @@ Berikut adalah tabel kompatibilitas bahasa C dan materi pada halaman ini di berb
 
 ## Reference
 - W3Schools. (n.d.). *C Syntax*. https://www.w3schools.com/c/c_syntax.php
+- Kernighan, B. W., & Ritchie, D. M. (1988). *The C programming language* (2nd ed.). Prentice Hall.
