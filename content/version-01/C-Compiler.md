@@ -4,7 +4,7 @@ title: "C Compiler"
 group: "C Programming"
 sorts: 2
 terms: "programing"
-owner: Chavia Alayda Putri (1251170166)
+owner: Chavia Alayda Putri 
 description: "Penulisan dan eksekusi kode C melalui peramban"
 ---
 
