@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T12:37:12+07:00 |
-| **title** | C Intro pada W3Schools |
-| **group** | C Programming |
-| **sorts** | 5 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Pengenalan bahasa C di W3Schools, mulai dari sejarahnya dibuat Dennis Ritchie tahun 1972, kegunaannya, alasan belajar C, sampai bedanya sama C++. |
+---
+date: 2026-12-29T12:37:12+07:00
+title: "C Intro pada W3Schools"
+group: "C Programming"
+sorts: 5
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Pengenalan bahasa C di W3Schools, mulai dari sejarahnya dibuat Dennis Ritchie tahun 1972, kegunaannya, alasan belajar C, sampai bedanya sama C++."
+---
 
 ## General
 C Intro adalah bab pengenalan bahasa C. C adalah bahasa pemrograman serbaguna yang dibuat Dennis Ritchie di Bell Labs tahun 1972. Bahasa ini populer karena cepat, didukung luas, dan ngebantu kita paham cara program bekerja di balik layar. Alasan utamanya awet adalah posisinya sebagai bahasa fundamental di ilmu komputer, dan C juga dekat banget sama UNIX karena sebagian besar UNIX ditulis pakai C.
@@ -138,3 +138,4 @@ Berikut adalah tabel kompatibilitas bahasa C dan materi pada halaman ini di berb
 
 ## Reference
 - W3Schools. (n.d.). *Introduction to C*. https://www.w3schools.com/c/c_intro.php
+- Kernighan, B. W., & Ritchie, D. M. (1988). *The C programming language* (2nd ed.). Prentice Hall.
