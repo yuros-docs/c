@@ -1,6 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "Reallocate Memory"
+group: "c"
+sorts: 1
+terms: "programing"
 owner: "Muhammad Malik Ihsan"
 description: "Dokumentasi mengenai fungsi realloc() untuk mengubah ukuran memori yang telah dialokasikan dalam bahasa C."
 ---
