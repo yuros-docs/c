@@ -1,6 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C Errors"
+group: "c"
+sorts: 6
+terms: "programing"
 owner: "Muhammad Malik Ihsan"
 description: "Mengenal kesalahan umum dalam pemrograman C, jenis error, serta cara menghindari dan memperbaikinya."
 ---
