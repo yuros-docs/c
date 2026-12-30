@@ -1,6 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C Debugging"
+group: "c"
+sorts: 8
+terms: "programing"
 owner: "Muhammad Malik Ihsan"
 description: "Mengenal proses debugging dalam bahasa C, teknik menemukan kesalahan, dan cara mencegah program mengalami error."
 ---
