@@ -4,7 +4,7 @@ title: "C Unions"
 group: C
 sorts: 4
 terms: "programing"
-owner: Raden Roro Azka Raihanah (1251170160)
+owner: Raden Roro Azka Raihanah
 description: "Penjelasan tentang union dalam bahasa C"
 ---
 
