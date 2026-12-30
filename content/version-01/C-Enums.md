@@ -4,7 +4,7 @@ title: "Menambahkan terjemahan C Enums"
 group: C
 sorts: 7
 terms: "programing"
-owner: Raden Roro Azka Raihanah (1251170160) 
+owner: Raden Roro Azka Raihanah 
 description: Menambahkan penjelasan C Enums 
 ---
 
