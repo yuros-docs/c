@@ -1,5 +1,5 @@
 ---
-date : 2026-12-28 20:00:00 +0700
+date :  2026-12-28T20:00:00+07:00
 title: C <math.h>
 group: C Reference
 sorts: 3
