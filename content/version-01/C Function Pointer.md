@@ -219,7 +219,7 @@ int main() {
 ```
 Output program berbeda tergantung fungsi yang dikirim, tanpa mengubah greet() sedikit pun.
 
-**Contoh dunia nyata: callback pada `qsort()`**  
+**Contoh callback pada `qsort()`**  
 
 Banyak fungsi di C Standard Library memakai callback. Contohnya qsort() di <stdlib.h>, Fungsi qsort() digunakan untuk mengurutkan elemen dalam array. Untuk menentukan urutan elemen, program perlu menyediakan fungsi pembanding (comparison function).    
 
@@ -257,13 +257,13 @@ int main() {
 - Callback membuat kode lebih fleksibel dan reusable.
 - Dipakai di C Standard Library, misalnya qsort().
 
-## Atribute
-| Atribut | Keterangan |
+## Attribute
+| Attribute | Keterangan |
 |---|---|
 |sumber materi| W3Schools |
 |Bahasa Pemrograman| C |
 |Jenis| RCallabck C|
-|fungsi| `void parameter()`, `callback()`, `runCallback()`, `main()`, `void (*callback)(int, int)`, `greet()` |
+|fungsi| `void parameter()`, `callback()`, `runCallback()`, `main()`, `void (*callback)(int, int)`, `greet()`, `type *name`, `type *name = &object`, `*name`, `&object`, `NULL,nullptr` |
 ## Example
 
 ###  code snipet 1  
@@ -433,7 +433,9 @@ Peringatan: 38 C terlalu panas!
 - Fungsi: `Callback`, `menu`, `kalkulator`, `array of function pointer`
 
 ## Spesifications
-karena tujuan panggilan baru diketahui saat program berjalan, compiler biasanya tidak bisa meng-inline panggilan lewat pointer. Hasilnya bisa sedikit lebih lambat dibanding panggilan langsung.
+karena tujuan panggilan baru diketahui saat program berjalan, compiler biasanya tidak bisa meng-inline panggilan lewat pointer. Hasilnya bisa sedikit lebih lambat dibanding panggilan langsung.  
+
+Errors / undefined behavior: dereferencing a null, uninitialized, dangling (freed or out-of-scope) or misaligned pointer is undefined behavior. Reading through a pointer of an incompatible type violates strict aliasing.
 
 ## Compability
 
@@ -447,4 +449,5 @@ karena tujuan panggilan baru diketahui saat program berjalan, compiler biasanya 
 
 - W3Schools. (n.d.). *C Function Pointer*. Retrieved December 28, 2026, from https://www.w3schools.com/c/c_functions_pointers.php
 - W3Schools. (n.d.). *C Callback Functions*. Retrieved December 28, 2026, from https://www.w3schools.com/c/c_functions_callback.php
+- Tutorials Center. (n.d.). *Pointers in C*. Retrieved December 29, 2026, from https://tutorialscenter.com/c-reference/type-pointers
 
