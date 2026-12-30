@@ -1,6 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C Error Handling"
+group: "c"
+sorts: 10
+terms: "programing"
 owner: "Muhammad Malik Ihsan"
 description: "Dokumentasi penanganan kesalahan dalam bahasa C menggunakan return values, error codes, perror(), strerror(), errno, dan exit()."
 ---
