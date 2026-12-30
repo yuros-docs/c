@@ -4,7 +4,7 @@ title: "C typedef"
 group: C
 sorts: 5
 terms: "programing"
-owner: Raden Roro Azka Raihanah (1251170160)
+owner: Raden Roro Azka Raihanah 
 description: "Penjelasan tentang typedef dalam bahasa C"
 ---
 
