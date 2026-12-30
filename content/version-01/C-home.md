@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T12:37:12+07:00 |
-| **title** | C HOME pada W3Schools |
-| **group** | C Programming |
-| **sorts** | 4 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Halaman pembuka tutorial C W3Schools yang mengenalkan bahasa C, contoh program pertama, dan peta materi yang bakal dipelajari dari struktur program sampai pointer dan file. |
+---
+date: 2026-12-29T12:37:12+07:00
+title: "C HOME pada W3Schools"
+group: "C Programming"
+sorts: 4
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Halaman pembuka tutorial C W3Schools yang mengenalkan bahasa C, contoh program pertama, dan peta materi yang bakal dipelajari dari struktur program sampai pointer dan file."
+---
 
 ## General
 C HOME adalah halaman pembuka tutorial C di W3Schools. Di sini C dikenalkan sebagai bahasa pemrograman serbaguna yang sudah dipakai lebih dari 50 tahun dan masih kepakai sampai sekarang. C disebut sangat powerful karena dipakai buat membangun sistem operasi, database, aplikasi, dan banyak perangkat lunak lain yang butuh cepat dan dekat sama mesinnya.
@@ -134,3 +134,4 @@ Berikut adalah tabel kompatibilitas bahasa C dan materi pada halaman ini di berb
 
 ## Reference
 - W3Schools. (n.d.). *C Tutorial*. https://www.w3schools.com/c/index.php
+- Kernighan, B. W., & Ritchie, D. M. (1988). *The C programming language* (2nd ed.). Prentice Hall.
