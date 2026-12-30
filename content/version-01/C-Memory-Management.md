@@ -4,7 +4,7 @@ title: "C Memory Management"
 group: C
 sorts: 8
 terms: "programming"
-owner: Raden Roro Azka Raihanah (1251770160)
+owner: Raden Roro Azka Raihanah
 description: Penjelasan tentang manajemen memori dalam bahasa C
 --- 
 
