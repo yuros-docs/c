@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29 10:54:00 +0700
 title: C Write to file
 group: C
 sorts: 1
