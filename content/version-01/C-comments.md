@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T12:37:12+07:00 |
-| **title** | C Comments pada W3Schools |
-| **group** | C Programming |
-| **sorts** | 9 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Komentar di C menurut W3Schools, beda komentar satu baris dan banyak baris, gunanya buat penjelasan dan menonaktifkan kode pas pengujian. |
+---
+date: 2026-12-29T12:37:12+07:00
+title: "C Comments pada W3Schools"
+group: "C Programming"
+sorts: 9
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Komentar di C menurut W3Schools, beda komentar satu baris dan banyak baris, gunanya buat penjelasan dan menonaktifkan kode pas pengujian."
+---
 
 ## General
 C Comments ngebahas komentar di bahasa C. Komentar dipakai buat ngejelasin kode C dan bikin kode lebih gampang dibaca. Komentar juga bisa dipakai buat mencegah kode dieksekusi pas lagi nyoba kode alternatif. Komentar diabaikan compiler, jadi nggak ngaruh sama sekali ke output program.
@@ -132,3 +132,4 @@ Berikut adalah tabel kompatibilitas bahasa C dan materi pada halaman ini di berb
 
 ## Reference
 - W3Schools. (n.d.). *C Comments*. https://www.w3schools.com/c/c_comments.php
+- Kernighan, B. W., & Ritchie, D. M. (1988). *The C programming language* (2nd ed.). Prentice Hall.
