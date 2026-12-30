@@ -4,7 +4,7 @@ title: "C Syllabus"
 group: "C Programming"
 sorts: 3
 terms: "programing"
-owner: Chavia Alayda Putri (1251170166)
+owner: Chavia Alayda Putri
 description: "Urutan materi pembelajaran bahasa C dari tingkat dasar"
 ---
 
