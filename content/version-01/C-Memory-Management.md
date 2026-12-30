@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T21:40:00+07:00
+date: 2026-12-24T09:00:00+07:00
 title: "C Memory Management"
 group: C
 sorts: 8
