@@ -1,5 +1,5 @@
 ---
-date : 2026-12-28 21:34:00 +0700
+date :  2026-12-28T21:34:00+07:00
 title: C <stdio.h>
 group: C Reference
 sorts: 7
