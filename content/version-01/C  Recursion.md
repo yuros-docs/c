@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29 T09:00:00+45:00.
 title: C Recursion
 group: C
 sorts: 1
@@ -238,9 +238,14 @@ Halo, selamat belajar C!
 ## Technical Summary
 - Header: `<stdio.h>` dibutuhkan untuk output menggunakan fungsi `printf`
 - `main()`: Prototipe fungsi diatas `main()` karena compiler membaca kode dari atas ke bawah. tanpa `main()`, compiler tidak tahu `add` sebelum baris pemanggilan.
+- base case: kondidsi berhenti untuk menghindari rekursi tak terbatas. sehingga apabila suatu kondisi yang, jika terpenuhi, mencegah panggilan rekursif lebih lanjut.
+- memory: Setiap pemanggilan memakai satu frame memori stack untuk parameter dan variabel lokalnya, sehingga penggunaan memori bergantung pada kedalaman pemanggilan.
+-  batasan kedalaman: Setiap pemanggilan fungsi butuh tempat untuk menyimpan parameternya, variabel lokalnya, dan alamat untuk kembali. sehingga, Kedalaman terlalu besar menyebabkan stack overflow.
+
 
 ## Spesifications
 - Bergantung algoritma: O(n) untuk sum, O(2ⁿ) untuk bilangan Fibonacci
+- tail call: teknik yang memungkinkan compiler untuk mengoptimalkan call recursive ekor dan menggunakan kembali frame tumpukan fungsi saat ini.
 
 ## Compability
 
