@@ -4,7 +4,7 @@ title: "C Practice Problems"
 group: "C Programming"
 sorts: 1
 terms: "programing"
-owner: Chavia Alayda Putri (1251170166)
+owner: Chavia Alayda Putri 
 description: "Halaman latihan soal pemrograman bahasa C"
 ---
 
