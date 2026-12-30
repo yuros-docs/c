@@ -1,5 +1,5 @@
 ---
-date: 28-12-2026
+date: 2026-12-24T09:00:00+07:00
 title: "C Arrays of Structs"
 terms: "programing"
 sorts: 2
