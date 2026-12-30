@@ -4,7 +4,7 @@ title: "C Allocate Memory"
 group: C
 sorts: 9
 terms: "programing"
-owner: Raden Roro Azka Raihanah (1251170160)
+owner: Raden Roro Azka Raihanah 
 description: "Penjelasan tentang alokasi memori dalam bahasa C"
 ---
 
