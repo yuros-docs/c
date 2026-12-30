@@ -1,5 +1,5 @@
 ---
-date : 2026-12-28 21:50:00 +0700
+date : 2026-12-28T21:59:00+07:00
 title: C <stdlib.h>
 group: C Reference
 sorts: 8
