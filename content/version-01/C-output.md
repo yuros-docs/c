@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T12:37:12+07:00 |
-| **title** | C Output pada W3Schools |
-| **group** | C Programming |
-| **sorts** | 8 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Cara menampilkan teks di C pakai printf menurut W3Schools, aturan tanda kutip ganda, dan perilaku banyak printf yang hasilnya nyambung di baris yang sama. |
+---
+date: 2026-12-29T12:37:12+07:00
+title: "C Output pada W3Schools"
+group: "C Programming"
+sorts: 8
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Cara menampilkan teks di C pakai printf menurut W3Schools, aturan tanda kutip ganda, dan perilaku banyak printf yang hasilnya nyambung di baris yang sama."
+---
 
 ## General
 C Output ngebahas cara nampilin nilai atau teks di C, yaitu pakai fungsi `printf()`. Contoh paling dasarnya program Hello World yang nampilin teks Hello World ke layar. Fungsi ini datang dari header `stdio.h`, jadi baris include-nya jangan sampai ketinggalan.
@@ -127,3 +127,4 @@ Berikut adalah tabel kompatibilitas bahasa C dan materi pada halaman ini di berb
 
 ## Reference
 - W3Schools. (n.d.). *C Output (Print Text)*. https://www.w3schools.com/c/c_output.php
+- Kernighan, B. W., & Ritchie, D. M. (1988). *The C programming language* (2nd ed.). Prentice Hall.
