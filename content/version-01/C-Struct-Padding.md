@@ -4,7 +4,7 @@ title: "C Struct Padding"
 group: C
 sorts: 6
 terms: "programing"
-owner: Raden Roro Azka Raihanah (1251170160)
+owner: Raden Roro Azka Raihanah
 description: "Penjelasan tentang struct padding dalam bahasa C"
 ---
 
