@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T12:37:12+07:00 |
-| **title** | C Get Started pada W3Schools |
-| **group** | C Programming |
-| **sorts** | 6 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Cara mulai belajar C di W3Schools, dari editor online tanpa install, pilihan compiler dan IDE per sistem operasi, sampai bikin dan menjalankan program C pertama. |
+---
+date: 2026-12-29T12:37:12+07:00
+title: "C Get Started pada W3Schools"
+group: "C Programming"
+sorts: 6
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Cara mulai belajar C di W3Schools, dari editor online tanpa install, pilihan compiler dan IDE per sistem operasi, sampai bikin dan menjalankan program C pertama."
+---
 
 ## General
 C Get Started ngebahas cara mulai ngoding C. Di W3Schools belajar C bisa dimulai tanpa install apa-apa karena ada editor online yang jalan langsung di browser dan nampilin kode sekaligus hasilnya. Contohnya program Hello World, dan kita disuruh nyoba sendiri ganti teks Hello World jadi nama sendiri lalu klik Run. Editor ini dipakai di seluruh tutorial buat nunjukin berbagai sisi bahasa C.
@@ -125,3 +125,4 @@ Berikut adalah tabel kompatibilitas bahasa C dan materi pada halaman ini di berb
 
 ## Reference
 - W3Schools. (n.d.). *Get Started with C*. https://www.w3schools.com/c/c_getstarted.php
+- Kernighan, B. W., & Ritchie, D. M. (1988). *The C programming language* (2nd ed.). Prentice Hall.
