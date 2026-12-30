@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29 10:20:00+07:00
 title: C Create a file
 group: C
 sorts: 1
@@ -49,7 +49,9 @@ fptr = fopen("C:\\directoryname\\filename.txt", "w");
 |sumber materi| W3Schools |
 |Bahasa Pemrograman| C |
 |Jenis| Membuat file dalam bahasa C|
-|fungsi| `FILE *fptr`, `filename`, `fopen()`, `fclose()` |
+|fungsi| `FILE *fptr`, `filename`, `fopen()`, `fclose()` |  
+
+
 ## Example
 
 ###  code snipet 1  
@@ -177,10 +179,12 @@ Kelas : 7 SMP
 Hobi  : Belajar Komputer
 ```
 ## Security and Privacy
-`Izin akses file tidak bisa diatur lewat fopen()` : `fopen()` tidak menyediakan cara menentukan izin akses file yang dibuat. Jika file baru dibuat, izinnya ditentukan oleh implementasi sistem. Di sistem POSIX (Linux, macOS), izin dipengaruhi nilai umask(). 
+`Izin akses file tidak bisa diatur lewat fopen()` : `fopen()` tidak menyediakan cara menentukan izin akses file yang dibuat. Jika file baru dibuat, izinnya ditentukan oleh implementasi sistem. Di sistem POSIX (Linux, macOS), izin dipengaruhi nilai umask().   
+
+
 ## Technical Summary
 - Header: `<stdio.h>` dibutuhkan untuk output menggunakan fungsi `printf`
-- Fungsi: `FILE *fptr`, `filename`, `fopen()`, `fclose()`, `w` (tulis, timpa), `a` (tambah), `r` (baca)    
+- Fungsi: `FILE *fptr`, `filename`, `fopen()`, `fclose()`, `w` (tulis, timpa), `a` (tambah), `r` (baca)
 
 
 ## Spesifications
