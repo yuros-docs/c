@@ -1,6 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "C Memory Mistakes"
+group: "c"
+sorts: 5
+terms: "programing"
 owner: "Muhammad Malik Ihsan"
 description: "Dokumentasi mengenai kesalahan umum dalam pengelolaan memori pada bahasa C dan cara menghindarinya."
 ---
