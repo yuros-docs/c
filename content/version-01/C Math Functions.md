@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29 T02:54:00 +0700
 title: C Math Functions
 group: C
 sorts: 3
