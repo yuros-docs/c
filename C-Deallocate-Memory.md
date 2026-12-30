@@ -1,6 +1,9 @@
 ---
-date: 28-12-2026
+date: 2026-12-28T09:00:00+07:00
 title: "Deallocate Memory"
+group: "c"
+sorts: 2
+terms: "programing"
 owner: "Muhammad Malik Ihsan"
 description: "Dokumentasi mengenai proses membebaskan memori yang telah dialokasikan dalam bahasa C."
 ---
