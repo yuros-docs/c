@@ -4,7 +4,7 @@ title: "C Keywords"
 group: "C Programming"
 sorts: 7
 terms: "programing"
-owner: Chavia Alayda Putri (1251170166)
+owner: Chavia Alayda Putri
 description: "Daftar kata kunci dalam bahasa C"
 ---
 
