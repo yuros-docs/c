@@ -4,7 +4,7 @@ title: "C Structs & Pointers"
 groups: C
 sorts: 3
 terms: "programing"
-owner: Raden Roro Azka Raihanah (1251170160)
+owner: Raden Roro Azka Raihanah 
 description: "Penjelasan tentang struct dan pointer dalam bahasa C"
 ---
 
