@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 01:54:00 +0700
+date: 2026-12-28T01:54:00 +0700
 title: C Function Pointer & C Function Callback
 group: C
 sorts: 1
