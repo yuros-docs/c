@@ -1,5 +1,5 @@
 ---
-date : 2026-12-28 09:00:00 +0700
+date : 2026-12-28 20:52:00 +0700
 title: C <stddef.h>
 group: C Reference
 sorts: 5
