@@ -1,5 +1,5 @@
 ---
-date : 2026-12-28 22:17:00 +0700
+date : 2026-12-28T22:17:00+07:00
 title: C <string.h>
 group: C Reference
 sorts: 9
