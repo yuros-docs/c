@@ -259,3 +259,4 @@ Halo, selamat belajar C!
 ## Reference
 
 - W3Schools. (n.d.). *C Recursion*. Retrieved December 28, 2026, from https://www.w3schools.com/c/c_functions_recursion.php
+- CoddyDocs. (n.d.). *Rekursi di C: base case, faktorial, dan kedalaman stack*. Retrieved December 29, 2026, from https://coddy.tech/docs/id/c/recursion
