@@ -4,7 +4,7 @@ title: "C Reference"
 group: "C Programming"
 sorts: 6
 terms: "programing"
-owner: Chavia Alayda Putri (1251170166)
+owner: Chavia Alayda Putri
 description: "Daftar referensi keyword dan library bahasa C"
 ---
 
