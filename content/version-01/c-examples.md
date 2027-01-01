@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28 23:00:00 +07:00
+date: 2026-12-28T23:00:00 +07:00
 title: "C Examples"
-group: "3D"
+group: "c"
 sorts: 6
 terms: "programing"
 owner: Shafina Dwi Aniska
